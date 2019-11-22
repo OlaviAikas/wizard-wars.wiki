@@ -6,5 +6,12 @@
 ## UI/HUD Team
 
 ## Magic Team
+We have attempted to code a simple spell but we have run into several problems:
+* Integrating a spell into the MapObject class: in the end, we decided to create a Spell class and a class per spell type (beam, projectile, etc...)
+* Integrating the change to make a spell work: we needed to understand how the drawing routines worked and where to shoehorn our code
+
+In the end, we did not manage to make a spell work. A spell objet is created, added to its allocated list, but then the routine freezes and we haven't been able to isolate the cause.
+
+We will continue working on this problem next week. 
 
 ## Networking Team
