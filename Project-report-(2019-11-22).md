@@ -4,6 +4,9 @@
 [x] Add achievements here like this example
 
 ## UI/HUD Team
+I fixed bugs in last weeks implementation of player.move(), and created a button class template. Next week I will probably work on some sort of minimap or other HUD element. - Olavi
+
+I built allegro git version from source to fix a bug and run the game, and made a prototype of a menu in SDL. Unfortunately SDL isn't compatible with allegro so next week I will be designing/making the main menu. - Chloe
 
 ## Magic Team
 We have attempted to code a simple spell but we have run into several problems:
