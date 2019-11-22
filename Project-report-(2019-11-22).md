@@ -14,4 +14,6 @@ In the end, we did not manage to make a spell work. A spell objet is created, ad
 
 We will continue working on this problem next week. 
 
+* We made a table of spells that we are going to implement: the elements and the associated keys on the keyboard, the appearance (projectiles, beams, shields..) and specific features for certain elements (slowdown for ice spells, the idea of fire spells going against water spells...).
+
 ## Networking Team
