@@ -19,6 +19,6 @@ We will continue working on this problem next week.
 
 * We made a table of spells that we are going to implement: the elements and the associated keys on the keyboard, the appearance (projectiles, beams, shields..) and specific features for certain elements (slowdown for ice spells, the idea of fire spells going against water spells...). We plan to split the work once we succeed to implement our first spell in the game.
 
--Wanqi, Yasamine, Mihails, Seorim
+-Wanqi, Yasamin, Mihails, Seorim
 
 ## Networking Team
