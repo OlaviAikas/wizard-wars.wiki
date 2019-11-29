@@ -14,7 +14,6 @@
 * I drew the sprite for the projectile and I tried to install aseprite but failed because of cmake issues.
 * I updated the spells branch and I worked on the spell casting part, but it seems like we need more time to debug. 
 
-##Networking Team
 
 ### Mihails
 * I spent 4 hours on Thursday learning gdb and trying to understand why creating a spell hangs the game. My results so far are:
