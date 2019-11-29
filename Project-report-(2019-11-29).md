@@ -2,6 +2,18 @@
 
 ## Map Team
 
+### Paul
+*I redid the map in order to have something that was at the right scale.
+*I finished the implementation of control points and modified the makefile so that it compile.
+*Next week, I will try to take care of the statics, and see why now static object do not collide as they should. I think it is due to a bug in the Map::check_collisions(), maybe the same that Mihails found for the spells, need to check.
+*Next week, I also intend to redefine our objectives for the next two weeks, in order to have a """playable""" version before Christmas break.
+
+### Damien
+*This week, I implemented code for character animations. It works for two sprites as of now.
+*Next week, I will create more sprites to test and complete the animations and fix bugs.
+
+### Ruiyao
+
 ## UI/HUD Team
 
 ### Olavi
@@ -24,7 +36,21 @@
   - After talking with Olavi, the problem was isolated to the assignment `std::list<Spells>::iterator j = i++;`, indeed, `i++;` is the function `i = i+1;`, so the assigment should be `j = i + 1;` to avoid modyfing `i`.
 * As git master, I helped and explained several merge conflicts.
 
+### Yasamin
+*I am working on the spells but did not manage to make any progress this week, I will keep working and try to find a way to make one work.
+
 ## Networking Team
 
 ### Johannes
-I tried to set up a cmake file for searching dependencies of allegro and boostasio for the makefile compiling the game. This turned out to be more time consuming than expected and not worth the effort. Next, I set up an asynchronous UDP server/client together with Uranchimeg to request and answer strings. Finally, I started writing classes to integrate the server/client in the existing game. I will continue this during the next week and work with the team on encoding data that needs to be transferred.
+*I tried to set up a cmake file for searching dependencies of allegro and boostasio for the makefile compiling the game. *This turned out to be more time consuming than expected and not worth the effort. Next, I set up an asynchronous UDP server/client together with Uranchimeg to request and answer strings. Finally, I started writing classes to integrate the server/client in the existing game. I will continue this during the next week and work with the team on encoding data that needs to be transferred.
+
+### Joci
+*I studied several async-server and client demos and wrote a simple version of server, found a website for available UDP port number and wrote the first version (not very successful though...) messages' classes based on Johannes's servent and client code.
+*I'll keep working on the messages' classes and study the multicasting server model and see if it works better.
+
+### Ashish
+*Implemented a sample UDP network with both server and client source codes (should be available on Wizard Wars github.) 
+*Discussed the implementation of the network in game context. Will encode data in “string” type.
+*Will have to now design an initial “Encode” program that will encode the data sent over the network
+
+### Uranchimeg
