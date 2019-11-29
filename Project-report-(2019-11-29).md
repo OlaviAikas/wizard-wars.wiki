@@ -18,8 +18,6 @@
 * I debugged for the Spell class and Projectile class and classified the characteristics into these 2 classes more precisely in order to make the code look simpler. I merged my code and debugged.
 * I spent some time studying the knowledge about usage and advanced application of lists online. I started to write the code to define a pointer to general spells and include it in the map object but it's remained to be finished next week.
 
-##Networking Team
-
 ### Mihails
 * I spent 4 hours on Thursday learning gdb and trying to understand why creating a spell hangs the game. My results so far are:
   - The bug occurs within the `Map::check_collisions()` function.
