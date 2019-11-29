@@ -5,8 +5,8 @@
 ## UI/HUD Team
 
 ### Olavi
-* I started working on the minimap and figures out how to draw it scaled to the resolution.
-* Next week I'll finish the implementation of the minimap to show player locations and then figure out something new maybe add a config file for settings.
+* I started working on the minimap and figured out how to draw it scaled to the resolution.
+* Next week I'll finish the implementation of the minimap to show player locations and then figure out something new to do maybe add a config file for settings.
 
 ## Magic Team
 
