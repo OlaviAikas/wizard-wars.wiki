@@ -5,7 +5,7 @@
 ### Paul
 * I redid the map in order to have something that was at the right scale.
 * I finished the implementation of control points and modified the makefile so that it compile.
-* Next week, I will try to take care of the statics, and see why now static object do not collide as they should. I think it is due to a bug in the Map::check_collisions(), maybe the same that Mihails found for the spells.I also intend to check with the others our short-term objectives (for the next two weeks).
+* Next week, I will try to take care of the statics, and see why now static object do not collide as they should. I think it is due to a bug in the Map::check_collisions(), maybe the same that Mihails found for the spells. I also intend to check with the others our short-term objectives (for the next two weeks).
 
 ### Damien
 * This week, I implemented code for character animations. It works for two sprites as of now.
