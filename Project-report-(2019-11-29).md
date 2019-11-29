@@ -23,5 +23,7 @@
 * As git master, I helped and explained several merge conflicts.
 
 ## Networking Team
+
 ###Johannes
+
 I tried to set up a cmake file for searching dependencies of allegro and boostasio for the makefile compiling the game. This turned out to be more time consuming than expected and not worth the effort. Next, I set up an asynchronous UDP server/client together with Uranchimeg to request and answer strings. Finally, I started writing classes to integrate the server/client in the existing game. I will continue this during the next week and work with the team on encoding data that needs to be transferred.
