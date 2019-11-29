@@ -19,6 +19,9 @@
 * I started working on the minimap and figured out how to draw it scaled to the resolution.
 * Next week I'll finish the implementation of the minimap to show player locations and then figure out something new to do maybe add a config file for settings.
 
+### Chloe
+* I implemented a mouse input inside of button.hpp and I added the new game and end game buttons to the menu. They are both functional but there is an issue with the button left corner that I have narrowed down.
+
 ## Magic Team
 
 ### Seorim
