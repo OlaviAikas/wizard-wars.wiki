@@ -2,7 +2,6 @@
 
 ## Map Team
 
-
 ## UI/HUD Team
 
 ## Magic Team
@@ -14,7 +13,7 @@
 ### Mihails
 * I spent 4 hours on Thursday learning gdb and trying to understand why creating a spell hangs the game. My results so far are:
   - The bug occurs within the check_collisions() function.
-  - After talking with Olavi, the problem was isolated to the assignment ˋstd::list<Spells>::iterator j = i++;ˋ, indeed, ˋi++;ˋ is the function ˋi = i+1;ˋ, so the assigment should be ˋj = i + 1ˋ to avoid modyfing ˋiˋ.
+  - After talking with Olavi, the problem was isolated to the assignment `std::list<Spells>::iterator j = i++;`, indeed, `i++;` is the function `i = i+1;`, so the assigment should be `j = i + 1` to avoid modyfing `i`.
 * As git master, I helped and explained several merge conflicts.
 
 ## Networking Team
