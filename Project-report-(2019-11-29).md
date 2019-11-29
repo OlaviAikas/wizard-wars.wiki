@@ -14,6 +14,10 @@
 * I drew the sprite for the projectile and I tried to install aseprite but failed because of cmake issues.
 * I updated the spells branch and I worked on the spell casting part, but it seems like we need more time to debug. 
 
+### Wanqi
+* I debugged for the Spell class and Projectile class and classified the characteristics into these 2 classes more precisely in order to make the code look simpler. I merged my code and debugged.
+* I spent some time studying the knowledge about usage and advanced application of lists online. I started to write the code to define a pointer to general spells and include it in the map object but it's remained to be finished next week.
+
 ##Networking Team
 
 ### Mihails
