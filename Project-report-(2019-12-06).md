@@ -15,6 +15,8 @@ Next week I will have finished with the basic character animations. Will start w
 
 ### Olavi
 
+I ended up implementing the rock spell this week together with Seorim and debugging for a long time because in the end we had to change the entire implementation of the MapObject lists to use pointers due to object cutting. Next week I definitely intend to finish the minimap and I'll also debug the button class so Chloe can focus on the settings dialog.
+
 ### Chloe
 
 ## Magic Team
