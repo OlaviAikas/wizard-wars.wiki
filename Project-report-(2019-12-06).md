@@ -32,6 +32,10 @@ I ended up implementing the rock spell this week together with Seorim and debugg
 
 
 ### Wanqi
+* To simplify our code, after inspiration by Olavi and group discussion, we abandoned some of the methods written before in the class Projectile. And instead, this week, I implemented a global vector in game.cpp which defines the direction of moving for every spell.
+* I implemented a new spell(fire pellets).
+* I started working on the other 2 classes which are beams and sprays. I asked for help from the tutor and finally have a basic idea to implement these 2 classes in way as efficient as possible. I also implemented the basic methods to draw a soft line(which is the basic model for beams) And I'm gonna try to make them successfully work next week. 
+
 
 ### Mihails
 * Fixed the iterator bug from last week (`i + 1` doesn't work on iterators, one needs to use `std::next`)
