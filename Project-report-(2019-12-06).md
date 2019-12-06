@@ -35,6 +35,7 @@
 ## Networking Team
 
 ### Johannes
+This week, I tried to debug the old implementation of the asynchronous UDP client and server, which had trouble with handling multiple requests. Thus, I restarted with a working synchronous implementation and set it up to run in multiple separate threads, with a message queue and respective event handlers. This now allows us to asynchronously transfer strings from the client to the server and back while running the game. Finally, I started integrating the Server and the Client as well as their parent class Interface into the latest version of the game in the master branch and enable basic synchronization between players. Next week, I will continue this task with the help of my colleagues.
 
 ### Joci
 
