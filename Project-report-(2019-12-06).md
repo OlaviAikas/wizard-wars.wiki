@@ -34,6 +34,10 @@ I ended up implementing the rock spell this week together with Seorim and debugg
 ### Wanqi
 
 ### Mihails
+* Fixed the iterator bug from last week (`i + 1` doesn't work on iterators, one needs to use `std::next`)
+* Helped with git
+* Took way too much time to understand the 8am group's work
+* Fixed a bug where pressing a spell button selected the spell twice or more
 
 ### Yasamin
 
