@@ -6,6 +6,9 @@
 
 ### Damien
 
+Added details and implemented methods to make animations smooth and include things such as a visible health bar. Added limits on camera movements to avoid going off bounds too far. Testing with temporary sprites on personnal computer. Merged personnal branch with master to get up to date and deleted redundant information. Many bugs to adress before pushing to master.
+Next week I will have finished with the basic character animations. Will start working with the spells group to implement hit detection and core gameplay elements.
+
 ### Ruiyao
 
 ## UI/HUD Team
