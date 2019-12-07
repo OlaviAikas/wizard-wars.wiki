@@ -47,6 +47,7 @@ I found a GUI compatible with allegro and started implementing the functions of 
 * Fixed a bug where pressing a spell button selected the spell twice or more
 
 ### Yasamin
+After changing the structure of the files of our branch and making the first spell work with Olavi’s help, I started working on the next spell classes and more precisely, the Beam class but I still have some issues with my code. So for next week, I will try to solve the issues and help in the drawing of the rest of the spells.
 
 ## Networking Team
 
