@@ -28,6 +28,10 @@ I searched for a allegro comparable GUI and started implementing the settings.
 * I started the category of the beam spell. I started by implementing the primitive using allegro library. Now the beam can be shown on the game as a straight line with certain width. And after discussion we decided to create some sprites so I plan to improve the class for beam to make it look nicer next week and I'm also gonna deal with the collision thing of the beam and obstacles and the continuous rotation with moving of mouse next week.
 
 ### Mihails
+* I created VS Code configurations for testing and debugging the game directly from VS Code
+* I rewrote the makefile entirely, making use of wildcards and prerequisites to avoid having to add to the makefile every time a new file is created and for speeding up the make process
+* I rewrote some code related to the selection of a spell, making it a series of if-else statements
+* Made the spell collisions work. This required making the `on_collision` functions virtual, creating a garbage collection system in the map, creating functions in the Player class for hitting and dying.
 
 ### Yasamin
 This week, after splitting the different spells thanks to the first spell that worked, I started working on the shield spells. However, I am not done yet with it and still need to work on it. I also started drawing the shields sprites.
