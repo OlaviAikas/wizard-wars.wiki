@@ -23,6 +23,8 @@ This week I finally finished minimap, figured out the problem with the button cl
 * This week, I tried to implement the zone spells, but I still need to work on it. I finished implementing the healing projectiles, and I fixed the problem with the rotation of the sprite.
 * Next week, I am going to continue working on zone spells, and actually implement specific features on it (like a fog spell that can hide players). Also, I am planning to work on the animation of the spell sprites with Mihails. 
 ### Wanqi
+* I drew the bitmaps of the fire projectiles, the healing beams and the focusing water beams. I implemented the fire projectiles.
+* I started the category of the beam spell. I started by implementing the primitive using allegro library. Now the beam can be shown on the game as a straight line with certain width. And after discussion we decided to create some sprites so I plan to improve the class for beam to make it look nicer next week and I'm also gonna deal with the collision thing of the beam and obstacles and the continuous rotation with moving of mouse next week.
 
 ### Mihails
 
