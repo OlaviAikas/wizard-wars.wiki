@@ -3,7 +3,7 @@
 ## Map Team
 
 ### Paul
-After consultation with Damien and Olavi, I did not put the map object as originally planned, and rather tried to solve the bug we had on the collisions of Control Points with players. With Mihails, we understood that the problem was coming from the inheritance of class and solved it. Then, I implemented a bar to show what time remains to capture a control point. Finally, I began to implement the mechanisms of death. I will finish it next week.
+After consultation with Damien and Olavi, I did not put the map objects on the map as originally planned, but tried to solve the bug on the collisions Control Points(CP)/Players. With Mihails, we managed to solve it. Then, I implemented a bar to show what time remains to capture a CP. Finally, I began to implement death of player. I will finish it next week.
 
 ### Damien
 This week I finalized the animations of the character (with test sprites), despite some bugs that will need to be adressed. I have started implementing a new way to detect hitboxes, in order to make the game smoother. Next week I will have resolved all the issues concerning animations, implement a health bar and finish the hitbox detection.
