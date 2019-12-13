@@ -31,6 +31,8 @@
 This week, I started continued the integration of the Client and Server in the game by setting up a structure to access the game status from the Client/Server class and to call respective methods updating the game. Also, I helped my colleagues on the networking team to get working on their part of the project. Next week, I will continue this job and clean/comment all my code such that the rest of the team can easily build upon my work once I have gone.
 
 ### Joci
+I finished adding bool value "havechanged", wrote the beginning part of message decoding.
+I'll change the encoding part a little bit to faciliate decoding after it's pushed, continue working on decoding, try to use "havechanged" to trigger clients' message sending.
 
 ### Ashish
 

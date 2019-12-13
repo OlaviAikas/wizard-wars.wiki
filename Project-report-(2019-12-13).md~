@@ -1,0 +1,43 @@
+# CSE201 Project Report (Wizard Wars project) due 2019-12-13:
+
+## Map Team
+
+### Paul
+
+### Damien
+
+### Ruiyao
+
+## UI/HUD Team
+
+### Olavi
+
+### Chloe
+
+## Magic Team
+
+### Seorim
+
+### Wanqi
+
+### Mihails
+
+### Yasamin
+
+## Networking Team
+
+### Johannes
+
+This week, I started continued the integration of the Client and Server in the game by setting up a structure to access the game status from the Client/Server class and to call respective methods updating the game. Also, I helped my colleagues on the networking team to get working on their part of the project. Next week, I will continue this job and clean/comment all my code such that the rest of the team can easily build upon my work once I have gone.
+
+### Joci
+
+### Ashish
+
+* Began the process of adapting the general network template to the game as was required last week. 
+* Discussed with the team as to how to go forward in distributing the workload and discussions may further continue.
+* Helped some teammates fix their IDE environments, were minor bugs due to updates. All were solved.
+* Will continue to debug any code in the networking group and discuss possible further improvements.
+* Will begin to comment code so, in the end, we are not all confused what our earlier code meant.
+
+### Uranchimeg
