@@ -34,6 +34,10 @@ This week, I started continued the integration of the Client and Server in the g
 
 ### Ashish
 
-* 
+* Began the process of adapting the general network template to the game as was required last week. 
+* Discussed with the team as to how to go forward in distributing the workload and discussions may further continue.
+* Helped some teammates fix their IDE environments, were minor bugs due to updates. All were solved.
+* Will continue to debug any code in the networking group and discuss possible further improvements.
+* Will begin to comment code so, in the end, we are not all confused what our earlier code meant.
 
 ### Uranchimeg
