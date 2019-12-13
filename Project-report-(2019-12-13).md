@@ -33,6 +33,7 @@ I searched for a allegro comparable GUI and started implementing the settings.
 * I rewrote the makefile entirely, making use of wildcards and prerequisites to avoid having to add to the makefile every time a new file is created and for speeding up the make process
 * I rewrote some code related to the selection of a spell, making it a series of if-else statements
 * Made the spell collisions work. This required making the `on_collision` functions virtual, creating a garbage collection system in the map, creating functions in the Player class for hitting and dying.
+* Helped Paul with Controlpoint code
 
 ### Yasamin
 This week, after splitting the different spells thanks to the first spell that worked, I started working on the shield spells. However, I am not done yet with it and still need to work on it. I also started drawing the shields sprites.
