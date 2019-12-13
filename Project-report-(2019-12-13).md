@@ -5,6 +5,7 @@
 ### Paul
 
 ### Damien
+This week I finalized the animations of the character (with test sprites), despite some bugs that will need to be adressed. I have started implementing a new way to detect hitboxes, in order to make the game smoother. Next week I will have resolved all the issues concerning animations, implement a health bar and finish the hitbox detection.
 
 ### Ruiyao
 
