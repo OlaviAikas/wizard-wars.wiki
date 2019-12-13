@@ -12,6 +12,8 @@
 
 ### Olavi
 
+This week I finally finished minimap, figured out the problem with the button class (template), and then pulled out many hairs trying to fix the segfault that occurs when you quit the game, but to no avail. Next week I intend to finish most of the HUD, especially to indicate what elements you have selected, and then maybe help others like the networking team, since Johannes is about to leave.
+
 ### Chloe
 
 ## Magic Team
