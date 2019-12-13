@@ -27,6 +27,8 @@ This week I finally finished minimap, figured out the problem with the button cl
 ### Mihails
 
 ### Yasamin
+This week, after splitting the different spells thanks to the first spell that worked, I started working on the shield spells. However, I am not done yet with it and still need to work on it. I also started drawing the shields sprites.
+For next week, I will continue doing the same thing and fixing the problems with the code of shield spells.
 
 ## Networking Team
 
