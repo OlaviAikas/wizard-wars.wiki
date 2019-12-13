@@ -17,7 +17,8 @@
 ## Magic Team
 
 ### Seorim
-
+* This week, I tried to implement the zone spells, but I still need to work on it. I finished implementing the healing projectiles, and I fixed the problem with the rotation of the sprite.
+* Next week, I am going to continue working on zone spells, and actually implement specific features on it (like a fog spell that can hide players). Also, I am planning to work on the animation of the spell sprites with Mihails. 
 ### Wanqi
 
 ### Mihails
