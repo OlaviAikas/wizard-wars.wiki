@@ -58,3 +58,4 @@ I'll change the encoding part a little bit to faciliate decoding after it's push
 * Will begin to comment code so, in the end, we are not all confused what our earlier code meant.
 
 ### Uranchimeg
+I encoded the spells this week. Planning to do more encoding in the upcoming week.
