@@ -14,6 +14,7 @@
 
 ### Olavi
 
+I made another HUD element this week to show what elements you have selected, although its not bound correctly yet as the spell branch isn't merged. Next week I'll keep debugging the segfault upon quitting and help the other branches merge to master.
 
 ### Chloe
 
