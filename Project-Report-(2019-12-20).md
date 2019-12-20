@@ -27,6 +27,9 @@ I made another HUD element this week to show what elements you have selected, al
 
 ### Wanqi
 
+ * I continued to work on the beam spells this week, made sure about some issues about the working principles about mouse-clicking(related to the tic thing) in allegro for some special characteristics of the beam spell. And we also created some new kinds of spells to be implemented.
+ * I plan to finish beams and also implement other new kinds of spells during the break.
+
 ### Mihails
 
 ### Yasamin
