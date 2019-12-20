@@ -21,7 +21,7 @@
 ### Seorim
 
  * This week, I continued working on the implementation of zone spells, and it is almost done.
- * During the break, I plan to finish all the zone spells (drawing sprites, implementation of on collision). I will also draw the elements for the UI.
+ * During the break, I plan to finish all the zone spells (drawing sprites, implementation of on collision). I will also draw the sprites of the elements (life, shield, fire..) for the UI.
 
 ### Wanqi
 
