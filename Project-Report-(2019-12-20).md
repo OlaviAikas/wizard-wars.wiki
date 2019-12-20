@@ -3,7 +3,7 @@
 ## Map Team
 
 ### Paul
-This week, I finished the implementation of death, it now does work and the game stops when a team don't have any lives left. I also transferred to the Network team, since most of the important work on the map team is done (we just need to actually put the map object on the map, which is not complicated, but long). Therefore, I talked a lot with the people of this team in order to understant the way the different part of the codes are working. Once done, I implemented a program in order for the server and the client to connect with each other. Over the holidays I will try to actually produce a fist connection through the game on two different computers.
+This week, I finished the implementation of death, it now does work and the game stops when a team don't have any lives left. I also transferred to the Network team, since most of the work on the map team is done (we just need to put the map objects on the map, which is simple but long). Therefore, I talked a lot with the team to understand how their code is working. Once done, I implemented a program for the game to know if it's a client or a server (and identify its server or clients). Over the holidays I will try to actually produce a fist connection through the game on two different computers.
 
 ### Damien
 - This week, I reworked the way the control points work. Currently working on bugfixes.
