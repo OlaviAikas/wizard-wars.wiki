@@ -39,7 +39,7 @@ I made another HUD element this week to show what elements you have selected, al
 ### Johannes
 
  * I continued working on synchronizing game states / player positions between clients and the server
- * I plan to get a working synchronization during the fall break
+ * I plan to get a working synchronization during the break
 
 ### Joci
 1.Added reset method to reset havechanged to false after encoding and decoding
