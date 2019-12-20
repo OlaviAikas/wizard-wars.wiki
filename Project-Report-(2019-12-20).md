@@ -6,7 +6,8 @@
 
 
 ### Damien
-
+- This week, I reworked the way the control points work. Currently working on bugfixes.
+- During the vacations I will be helping out the Spells group in implementing different spells such as a turret.
 ### Ruiyao
 
 ## UI/HUD Team
