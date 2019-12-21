@@ -18,6 +18,8 @@ I made another HUD element this week to show what elements you have selected, al
 
 ### Chloe
 
+I built the settings button and started implementing the settings functions.
+
 ## Magic Team
 
 ### Seorim
