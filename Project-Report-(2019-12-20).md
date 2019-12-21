@@ -57,3 +57,5 @@ I'll keep working on decoding for spell.
 ### Ashish
 
 ### Uranchimeg
+
+This week I wrote the transmit_change function to send messages when there is a change in the players or in the spells. Next week, I am going to work on decoding.
