@@ -36,6 +36,8 @@ I made another HUD element this week to show what elements you have selected, al
 * Fixed a bug where spells collided with noclip objects
 
 ### Yasamin
+This week our group discussed major final changes on the structure of the spells. Moreover, I drew the sprite for the basic shield and kept improving the main shield class.
+During the holidays, I am planning to finish all the shield spells and its subcategories and draw their corresponding sprites.
 
 ## Networking Team
 
