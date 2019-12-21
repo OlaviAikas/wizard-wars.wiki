@@ -31,6 +31,9 @@ I made another HUD element this week to show what elements you have selected, al
  * I plan to finish beams and also implement other new kinds of spells during the break.
 
 ### Mihails
+* Helped Paul with some parts of the code related to death
+* Finished implementing collisions for all types of projectiles
+* Fixed a bug where spells collided with noclip objects
 
 ### Yasamin
 
