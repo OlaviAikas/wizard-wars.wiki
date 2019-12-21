@@ -45,9 +45,9 @@ I made another HUD element this week to show what elements you have selected, al
  * I plan to get a working synchronization during the break
 
 ### Joci
-1.Added reset method to reset havechanged to false after encoding and decoding
-2.Finished decoding for player and controlpoint
-3.Changed a bit of the encoding format
+1. Added reset method to reset havechanged to false after encoding and decoding
+2. Finished decoding for player and controlpoint
+3. Changed a bit of the encoding format
 I'll keep working on decoding for spell.
 
 ### Ashish
