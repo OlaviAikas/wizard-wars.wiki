@@ -1,1 +1,0 @@
-I was substituted in the map group and spells group so that we can finish our codes. I finished coding the collision objects with coordinates and drew the control points in 3 different forms.
