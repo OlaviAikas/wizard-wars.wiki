@@ -38,3 +38,5 @@
 ### Ashish
 
 ### Uranchimeg
+
+I was substituted in the map team. I drew control point sprites in 3 different forms and finished coding collision objects with coordinates.
