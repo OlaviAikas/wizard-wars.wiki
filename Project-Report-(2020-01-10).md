@@ -11,6 +11,7 @@
 ## UI/HUD Team
 
 ### Olavi
+I finally patched the famous segfault that was caused by a blunder with virtual destructors. In other news I fixed some bugs with the HUD and its scaling and implemented the element pickers. Next up I'll work on encoding the spells for networking purposes.
 
 ## Chloe
 
