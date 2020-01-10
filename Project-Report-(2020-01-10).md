@@ -3,6 +3,7 @@
 ## Map Team
 
 ### Paul
+This week I managed to do a link between two computers through the game, by modifying the server and the client and by incorporating it in the game through two new game states. Now I just need to finish with Joci to create the encoding and decoding function, and to make them activate at the good time. I just hope there won't be any memory problem.
 
 ### Damien
 
