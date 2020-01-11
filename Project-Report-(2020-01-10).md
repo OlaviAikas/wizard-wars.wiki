@@ -36,6 +36,7 @@ I finally patched the famous segfault that was caused by a blunder with virtual 
 
 
 ### Joci
+*I was stuck fixing errors this week. I'll write 'encode spells' separately for client and server.
 
 ### Ashish
 
