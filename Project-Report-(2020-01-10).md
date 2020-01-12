@@ -40,6 +40,8 @@ I was stuck fixing errors this week. I'll write 'encode spells' separately for c
 
 ### Ashish
 
+Worked on commenting on certain bits of code for better understanding. 
+
 ### Uranchimeg
 
 I was substituted in the map team. I drew control point sprites in 3 different forms and finished coding collision objects with coordinates.
