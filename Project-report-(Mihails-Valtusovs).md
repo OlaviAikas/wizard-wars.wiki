@@ -30,4 +30,5 @@ As part of the Wizard Wars team and as Git master, I have done the following:
   * Helped the networking team (Paul) during the final stretch by providing the server and debugging together.
   * Helped nearly all the team members with coding by giving helpful tips
   * Provided ambient music and a deadline display
+
 As a conclusion, I managed to be regular in my effort throughout the duration of the project, and I am proud of the game we managed to make together, even if it is a bit rough around the edges.
