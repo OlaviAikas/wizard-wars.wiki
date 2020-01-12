@@ -6,18 +6,26 @@ As part of the Wizard Wars team and as Git master, I have done the following:
 * I have made configurations to build game and launch gdb from VS Code, which was used by many of my teammates
 * I have helped nearly all of my teammates in the following:
   * Git corruptions
-  * Git merges
+  * Git merges (*a lot of them*)
   * Git general usage
   * Help with C++ coding in the following features:
     * Sound
     * Settings
     * Controlpoints
-* I have basically managed the git respository alongside Olavi
+  * CSE201 virtual machine installation
+  * Helpful insights to the problems they were having
+* I have basically managed the git repository alongside Olavi by checking for faulty merges and trying to keep track of all the changes
 * As part of the Spells team I have implemented:
   * rock projectile collision
   * player status effects (frozen, invisible)
   * fixes for spells
+  * helped with the first version of shield
 * Fixed loads of bugs
 * Implemented the following features unrelated with my team:
   * Garbage collection (deletion of spells)
   * Edge scrolling (and bugfix) 
+  * Camera bounds (prevent camera from going out of bounds)
+* During the final stretch (Friday, Saturday and Sunday in the computer labs):
+  * Helped the networking team (Paul) during the final stretch by providing the server and debugging together.
+  * Helped nearly all the teammembers with coding by giving helpful tips
+  * Provided ambient music and a deadline display
